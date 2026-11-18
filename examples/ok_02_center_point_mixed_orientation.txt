@@ -1,0 +1,13 @@
+# points (tabs and spaces), blank lines are allowed
+
+1	0	0
+2 10 0
+3	10 10
+4 0 10
+5 5 5
+
+# triangles, some written clockwise: they are normalised to CCW
+1 1 2 5
+2 2 5 3
+3 3 4 5
+4 1 5 4
